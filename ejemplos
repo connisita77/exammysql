@@ -1,0 +1,9 @@
+-- Registar un cliente 
+CALL registrar_cliente ('tatiana', 'carrillo', 'tatia@gmail.com', '5551234567', @id);
+SELECT @id;
+
+-- CONSULTAR COMPRAS 
+SELECT total_compras_clientes(@id);
+
+-- BUSCAR CLIENTE POR CORREO 
+SELECT obtener_id_cliente('tati@gmail.com');
